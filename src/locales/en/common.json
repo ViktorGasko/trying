@@ -1,9 +1,22 @@
 {
   "dashboard": {
-    "title": "Dashboard",
-    "description": "Welcome to your dashboard!"
+    "title": "Home",
+    "description": "Welcome to your dashboard!",
+    "usersList.title": "Last active users",
+    "usersList.link": "All users",
+    "welcomeTitle": "Welcome to UserManager",
+    "total.title": "Total users",
+    "active.title": "Active users",
+    "inactive.title": "Inactive users",
+    "total.desc": "Total registered accounts",
+    "active.desc": "Total active account",
+    "inactive.desc": "Total inactive account"
   },
   "usersList": {
     "title": "Users List"
+  },
+  "error": {
+    "defaultMessage": "There was a error.",
+    "someDataMissing": "There was a error during loading of stats. Not all data are displayed."
   }
 }

@@ -1,6 +1,10 @@
 .app-layout {
   min-height: 100vh;
 
+  .header-bg {
+    background-color: #002766
+  }
+
   .app-header {
     padding-left: 16px;
     padding-right: 16px;
@@ -25,6 +29,7 @@
     .app-menu {
       flex: 1;
       min-width: 0;
+      background-color: inherit;
     }
   }
 
